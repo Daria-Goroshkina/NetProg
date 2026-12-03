@@ -1,13 +1,13 @@
 CXX = g++
 CXXFLAGS = -Wall -O2
-TARGET = daytime
+TARGET = echo
 
 all: $(TARGET)
 
-$(TARGET): daytime.cpp
-	$(CXX) $(CXXFLAGS) -o $@ $^
+$(TARGET): echo.cpp
+ $(CXX) $(CXXFLAGS) -o $@ $^
 
 clean:
-	rm -f $(TARGET)
+ rm -f $(TARGET)
 
 .PHONY: all clean
